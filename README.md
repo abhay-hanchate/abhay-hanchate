@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/world-night.svg">
-  <img src="assets/world-day.svg" width="100%" alt="The love that moves the sun and the other stars. A small world turns. A dot falls past, is caught in its orbit, and never leaves.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lens-night.svg">
+  <img src="assets/lens-day.svg" width="100%" alt="Good eye. You found me. A lens drifts across a field of dots, then finds the one that lights up.">
 </picture>
 
 I'm Abhay, from Mumbai. I study AI and data science and work in computer vision, which mostly means teaching machines to notice things.
