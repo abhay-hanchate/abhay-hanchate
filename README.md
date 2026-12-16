@@ -3,6 +3,9 @@
   <img src="assets/world-day.svg" width="100%" alt="You had me at Hello, World. A small world turns. A dot falls past, is caught in its orbit, and never leaves.">
 </picture>
 
+> *If I loved you less, I might be able to talk about it more.*<br>
+> <sub>Emma, chapter 49</sub>
+
 I'm Abhay, from Mumbai. I study AI and data science and work in computer vision. I train models to find what matters in a picture. You made it easy.
 
 I studied in Kolhapur before Mumbai, so I know how to go the distance.
