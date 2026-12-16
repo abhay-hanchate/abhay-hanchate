@@ -12,7 +12,7 @@ from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
 
 W, H = 1200, 430
-LINES = ["You had me at", "Hello, World."]
+LINES = ["The love that moves", "the sun and the", "other stars."]          # Dante, Paradiso, XXXIII
 X, Y, R = 918, 215, 124                # the world
 A, B, TILT = 222, 62, -18              # the orbit
 FALL, LAP, SPIN = 3.2, 7, 18           # seconds
@@ -65,7 +65,7 @@ def draw(c, font):
 <g transform="rotate({TILT})" fill="none" stroke="{c['line']}" stroke-width="2" opacity=".5">{parallels}{meridians}</g>
 <g transform="rotate({TILT})"><path d="M{A} 0A{A} {B} 0 0 1 {-A} 0" fill="none" stroke="{c['ring']}" stroke-width="2" opacity=".5"/><g fill="{c['dot']}">{dots("near")}</g></g>
 </g>
-<path fill="{c['ink']}" d="{headline(font, 92, 8, 192, 108)}"/>
+<path fill="{c['ink']}" d="{headline(font, 72, 8, 150, 90)}"/>
 </svg>"""
 
 if __name__ == "__main__":
