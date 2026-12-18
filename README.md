@@ -22,7 +22,7 @@ This island is literally shaped like a heart. Save the trip, you’re already li
   <img src="assets/snake-day.svg" width="100%" alt="A snake eats a year of my commits, then stops at the best day and leaves it.">
 </picture>
 
-It eats a whole year of my work and saves the best day. I'm saving it for you.
+It eats a whole year of my work and saves the best day. 
 
 <br>
 
