@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="t">
+<title id="t">A stick figure throws darts at the heart above a girl. The first hits his energy drink, the second cracks his laptop. She walks away with her heart, and a little rain cloud settles over him.</title>
+<style>
+.l{fill:none;stroke:#3a1a2a;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.me{transform-origin:200px 356px}.arm{transform-origin:200px 208px}.head{transform-origin:200px 192px}
+.can{transform-origin:738px 299px}.spill{transform-origin:750px 300px}
+.legA{transform-origin:996px 296px}.legB{transform-origin:1024px 296px}
+.q{transform-origin:0 0}
+.d1{offset-path:path("M246 194C470 40 820 30 950 104C1000 140 860 236 742 268");offset-rotate:auto;offset-distance:100%}
+.d2{offset-path:path("M246 194C500 80 760 90 880 160C930 190 760 236 652 262");offset-rotate:auto;offset-distance:100%}
+.cloud{opacity:1}.crack{opacity:1}.screen{opacity:.15}
+.drop{animation:drop .9s linear infinite}
+@media (prefers-reduced-motion:reduce){.drop{animation:none}}
+@media (prefers-reduced-motion:no-preference){
+.scene{animation:scene 15.0s infinite linear}
+.me{animation:lean 15.0s infinite ease-in-out}.arm{animation:arm 15.0s infinite ease-in-out}.head{animation:head 15.0s infinite ease-in-out}
+.d1{animation:d1 15.0s infinite cubic-bezier(.35,.15,.6,1)}.d2{animation:d2 15.0s infinite cubic-bezier(.35,.15,.6,1)}
+.q1{animation:q1 15.0s infinite linear}.q2{animation:q2 15.0s infinite linear}
+.can{animation:can 15.0s infinite ease-in-out}.spill{animation:spill 15.0s infinite ease-out}
+.crack{animation:crack 15.0s infinite linear}.screen{animation:dim 15.0s infinite linear}.laptop{animation:shake 15.0s infinite linear}
+.girl{animation:walk 15.0s infinite linear}.step{animation:bob 15.0s infinite linear}.legA{animation:legA 15.0s infinite linear}.legB{animation:legB 15.0s infinite linear}
+.heart{animation:float 15.0s infinite ease-in-out}.cloud{animation:cloud 15.0s infinite ease-out}
+}
+@keyframes scene{0.00%{opacity:0}2.67%{opacity:1}92.67%{opacity:1}100.00%{opacity:0}}
+@keyframes lean{0.00%{transform:rotate(0deg)}4.00%{transform:rotate(0deg)}8.67%{transform:rotate(-5deg)}10.00%{transform:rotate(6deg)}14.00%{transform:rotate(0deg)}30.67%{transform:rotate(0deg)}35.33%{transform:rotate(-5deg)}36.67%{transform:rotate(6deg)}40.67%{transform:rotate(0deg)}64.67%{transform:rotate(0deg)}69.33%{transform:rotate(5deg)}92.67%{transform:rotate(5deg)}100.00%{transform:rotate(5deg)}}
+@keyframes arm{0.00%{transform:rotate(0deg)}4.00%{transform:rotate(0deg)}8.67%{transform:rotate(-80deg)}10.00%{transform:rotate(30deg)}14.00%{transform:rotate(0deg)}30.67%{transform:rotate(0deg)}35.33%{transform:rotate(-80deg)}36.67%{transform:rotate(30deg)}40.67%{transform:rotate(0deg)}48.67%{transform:rotate(0deg)}52.00%{transform:rotate(-86deg)}62.67%{transform:rotate(-86deg)}68.00%{transform:rotate(92deg)}70.00%{transform:rotate(84deg)}92.67%{transform:rotate(88deg)}100.00%{transform:rotate(88deg)}}
+@keyframes head{0.00%{transform:rotate(0deg)}21.33%{transform:rotate(0deg)}24.00%{transform:rotate(10deg)}29.33%{transform:rotate(10deg)}31.33%{transform:rotate(0deg)}48.00%{transform:rotate(0deg)}50.67%{transform:rotate(-12deg)}62.67%{transform:rotate(-12deg)}66.00%{transform:rotate(14deg)}92.67%{transform:rotate(14deg)}100.00%{transform:rotate(14deg)}}
+@keyframes d1{0.00%{offset-distance:0%;opacity:0}9.33%{offset-distance:0%;opacity:0}9.67%{offset-distance:0%;opacity:1}20.00%{offset-distance:100%;opacity:1}100.00%{offset-distance:100%;opacity:1}}
+@keyframes d2{0.00%{offset-distance:0%;opacity:0}36.00%{offset-distance:0%;opacity:0}36.33%{offset-distance:0%;opacity:1}46.67%{offset-distance:100%;opacity:1}100.00%{offset-distance:100%;opacity:1}}
+@keyframes q1{0.00%{transform:rotate(0deg)}20.00%{transform:rotate(0deg)}20.53%{transform:rotate(9deg)}21.07%{transform:rotate(-7deg)}21.60%{transform:rotate(5deg)}22.13%{transform:rotate(-3deg)}22.67%{transform:rotate(0deg)}100.00%{transform:rotate(0deg)}}
+@keyframes q2{0.00%{transform:rotate(0deg)}46.67%{transform:rotate(0deg)}47.20%{transform:rotate(9deg)}47.73%{transform:rotate(-7deg)}48.27%{transform:rotate(5deg)}48.80%{transform:rotate(-3deg)}49.33%{transform:rotate(0deg)}100.00%{transform:rotate(0deg)}}
+@keyframes can{0.00%{transform:rotate(0deg)}20.00%{transform:rotate(0deg)}21.00%{transform:rotate(8deg)}22.00%{transform:rotate(-5deg)}23.00%{transform:rotate(3deg)}24.00%{transform:rotate(0deg)}100.00%{transform:rotate(0deg)}}
+@keyframes spill{0.00%{transform:scaleX(0)}22.67%{transform:scaleX(0)}29.33%{transform:scaleX(1)}100.00%{transform:scaleX(1)}}
+@keyframes crack{0.00%{opacity:0}46.67%{opacity:0}46.93%{opacity:1}100.00%{opacity:1}}
+@keyframes dim{0.00%{opacity:1}46.67%{opacity:1}47.33%{opacity:.25}48.00%{opacity:.8}48.67%{opacity:.15}100.00%{opacity:.15}}
+@keyframes shake{0.00%{transform:translate(0,0)}46.67%{transform:translate(0,0)}47.20%{transform:translate(3px,-1px)}47.73%{transform:translate(-3px,1px)}48.27%{transform:translate(2px,0)}48.80%{transform:translate(0,0)}100.00%{transform:translate(0,0)}}
+@keyframes walk{0.00%{transform:translateX(0)}57.33%{transform:translateX(0)}74.67%{transform:translateX(300px)}100.00%{transform:translateX(300px)}}
+@keyframes bob{0.00%{transform:translateY(0)}57.33%{transform:translateY(0)}59.50%{transform:translateY(-4px)}61.67%{transform:translateY(0px)}63.83%{transform:translateY(-4px)}66.00%{transform:translateY(0px)}68.17%{transform:translateY(-4px)}70.33%{transform:translateY(0px)}72.50%{transform:translateY(-4px)}74.67%{transform:translateY(0px)}100.00%{transform:translateY(0)}}
+@keyframes legA{0.00%{transform:rotate(0deg)}57.33%{transform:rotate(0deg)}59.50%{transform:rotate(14deg)}61.67%{transform:rotate(-14deg)}63.83%{transform:rotate(14deg)}66.00%{transform:rotate(-14deg)}68.17%{transform:rotate(14deg)}70.33%{transform:rotate(-14deg)}72.50%{transform:rotate(14deg)}74.67%{transform:rotate(-14deg)}76.00%{transform:rotate(0deg)}100.00%{transform:rotate(0deg)}}
+@keyframes legB{0.00%{transform:rotate(0deg)}57.33%{transform:rotate(0deg)}59.50%{transform:rotate(-14deg)}61.67%{transform:rotate(14deg)}63.83%{transform:rotate(-14deg)}66.00%{transform:rotate(14deg)}68.17%{transform:rotate(-14deg)}70.33%{transform:rotate(14deg)}72.50%{transform:rotate(-14deg)}74.67%{transform:rotate(14deg)}76.00%{transform:rotate(0deg)}100.00%{transform:rotate(0deg)}}
+@keyframes float{0.00%{transform:translateY(0)}10.67%{transform:translateY(-6px)}21.33%{transform:translateY(0)}32.00%{transform:translateY(-6px)}42.67%{transform:translateY(0)}53.33%{transform:translateY(-6px)}64.00%{transform:translateY(0)}74.67%{transform:translateY(-6px)}100.00%{transform:translateY(0)}}
+@keyframes cloud{0.00%{opacity:0;transform:translateY(-14px)}66.67%{opacity:0;transform:translateY(-14px)}72.00%{opacity:1;transform:translateY(0)}100.00%{opacity:1;transform:translateY(0)}}
+@keyframes drop{0.00%{transform:translateY(0);opacity:0}12%{transform:translateY(0);opacity:1}88%{opacity:1}100%{transform:translateY(28px);opacity:0}}
+</style>
+<path d="M40 358H1160" stroke="#b9a3ab" stroke-width="2" stroke-linecap="round"/>
+<g class="scene">
+
+<g class="me">
+  <g class="cloud"><path d="M166 96C154 96 150 80 162 76C162 62 182 58 188 68C196 54 220 58 220 74C234 72 240 90 228 96Z" fill="#9aa5b3"/><path class="drop" style="animation-delay:-0s" d="M182 104v8" stroke="#4c8ee8" stroke-width="3" stroke-linecap="round"/><path class="drop" style="animation-delay:-0.35s" d="M198 104v8" stroke="#4c8ee8" stroke-width="3" stroke-linecap="round"/><path class="drop" style="animation-delay:-0.15s" d="M214 104v8" stroke="#4c8ee8" stroke-width="3" stroke-linecap="round"/><path class="drop" style="animation-delay:-0.5s" d="M230 104v8" stroke="#4c8ee8" stroke-width="3" stroke-linecap="round"/><path class="drop" style="animation-delay:-0.6s" d="M190 104v8" stroke="#4c8ee8" stroke-width="3" stroke-linecap="round"/><path class="drop" style="animation-delay:-0.25s" d="M222 104v8" stroke="#4c8ee8" stroke-width="3" stroke-linecap="round"/></g>
+  <g class="head"><circle class="l" cx="200" cy="170" r="21"/></g>
+  <path class="l" d="M200 191V280M200 280L176 356M200 280L224 356M200 208L174 254"/>
+  <g class="arm"><path class="l" d="M200 208L246 194"/></g>
+</g>
+
+<path class="l" d="M560 300H800M576 300V358M784 300V358"/>
+<g class="laptop">
+  <path d="M598 298H700L708 300H590Z" fill="#3a1a2a"/>
+  <path d="M606 296L614 236H694L700 296Z" fill="#dfe8f5" stroke="#3a1a2a" stroke-width="4" stroke-linejoin="round"/>
+  <path class="screen" d="M612 290L619 242H689L694 290Z" fill="#4c8ee8" opacity=".35"/>
+  <path class="crack" d="M652 262L634 248L626 252M652 262L670 244L684 246M652 262L660 286M652 262L628 278L620 290M652 262L676 274" fill="none" stroke="#3a1a2a" stroke-width="2" stroke-linecap="round"/>
+</g>
+<path class="spill" d="M748 300C770 304 800 300 814 302C800 306 772 306 748 304Z" fill="#2fbf57"/>
+<g class="can"><rect x="727" y="242" width="22" height="57" rx="4" fill="#2a2f38" stroke="#3a1a2a" stroke-width="3"/><path d="M730 262H746M730 268H746" stroke="#2fbf57" stroke-width="3"/><path d="M732 246H744" stroke="#b9a3ab" stroke-width="2"/></g>
+
+<g class="girl"><g class="step">
+  <g class="heart"><path d="M0 6C-14 -4 -16 -14 -9 -19C-5 -22 -1 -20 0 -16C1 -20 5 -22 9 -19C16 -14 14 -4 0 6Z" transform="translate(1010 104) scale(1.4)" fill="#ea4a62"/></g>
+  <circle class="l" cx="1010" cy="170" r="20"/>
+  <path class="l" d="M990 168C986 194 984 208 978 222M1030 168C1034 194 1036 208 1042 222M992 160C998 146 1022 146 1028 160"/>
+  <path class="l" d="M1010 190V214M1010 214L982 296H1038L1010 214M1010 214L986 258M1010 214L1034 258"/>
+  <path class="l legA" d="M996 296L992 356"/><path class="l legB" d="M1024 296L1028 356"/>
+</g></g>
+
+<g class="d1"><g class="q q1"><path d="M-26 0H8" stroke="#3a1a2a" stroke-width="3" stroke-linecap="round"/><path d="M8 -4L18 0L8 4Z" fill="#3a1a2a"/><path d="M-26 0L-34 -8M-26 0L-34 8M-20 0L-28 -8M-20 0L-28 8" stroke="#ea4a62" stroke-width="3" stroke-linecap="round"/></g></g><g class="d2"><g class="q q2"><path d="M-26 0H8" stroke="#3a1a2a" stroke-width="3" stroke-linecap="round"/><path d="M8 -4L18 0L8 4Z" fill="#3a1a2a"/><path d="M-26 0L-34 -8M-26 0L-34 8M-20 0L-28 -8M-20 0L-28 8" stroke="#ea4a62" stroke-width="3" stroke-linecap="round"/></g></g>
+</g>
+</svg>
