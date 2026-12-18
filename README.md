@@ -3,7 +3,7 @@
   <img src="assets/darts-day.svg" width="100%" alt="A stick figure throws darts at the heart above a girl. One hits his energy drink, the next hits his laptop. She laughs, and her heart grows anyway.">
 </picture>
 
-I've been aiming for your heart all year. So far I've hit my energy drink and my laptop. I'm not giving up.
+Hit your heart on localhost. No idea what happened here
 
 <br>
 
