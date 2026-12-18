@@ -30,5 +30,3 @@ It eats a whole year of my work and saves the best day. I'm saving it for you.
 
 <br>
 
-> *If I loved you less, I might be able to talk about it more.*<br>
-> <sub>Emma, chapter 49</sub>
