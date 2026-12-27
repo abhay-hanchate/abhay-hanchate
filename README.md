@@ -10,8 +10,7 @@ I've also worked on:
 - **Space:** matching photos of the Moon taken under very different light
 - **Energy:** predicting solar power and the voltage on a street a day ahead
 - **Emergency response:** getting an ambulance to a hospital that can treat the patient
-- **Security:** spotting phishing emails with machine learning
-- **Big data:** Spark pipelines for city and space data
+
 
 I'm a web developer too, at Vision Systems and Solutions. I built their website, and then they hired me.
 
