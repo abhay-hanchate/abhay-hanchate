@@ -13,9 +13,10 @@ README = Path(__file__).resolve().parent.parent / "README.md"
 
 
 def sentence(contributions):
+    # In the README this must not start the line: GitHub shows raw ** after a leading comment.
     birds, each = tree.flock_size(contributions)
     share = "every contribution" if each == 1 else f"every {each} contributions"
-    return f"Those are **{birds:,} birds**, one for {share} I made in the past year."
+    return f"**{birds:,} birds**, one for {share} I made in the past year."
 
 
 if __name__ == "__main__":
