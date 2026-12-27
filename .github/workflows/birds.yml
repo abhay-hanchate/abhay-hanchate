@@ -1,0 +1,43 @@
+name: Count the birds
+
+on:
+  schedule:
+    - cron: "37 21 * * *" # 03:07 in Mumbai
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: birds
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Draw today's flock
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          count=$(gh api graphql -F login="$GITHUB_REPOSITORY_OWNER" \
+            -f query='query($login: String!) { user(login: $login) { contributionsCollection { contributionCalendar { totalContributions } } } }' \
+            --jq .data.user.contributionsCollection.contributionCalendar.totalContributions)
+          echo "$count contributions"
+          python3 source/update.py "$count" out
+
+      - name: Publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # The drawings are large and change daily, so the output branch only ever holds one commit.
+          git add --force out
+          drawings=$(git commit-tree "$(git write-tree --prefix=out/)" -m "Draw today's flock")
+          git push --force origin "$drawings:refs/heads/output"
+          git reset --quiet
+
+          if ! git diff --quiet README.md; then
+            git commit --quiet -m "Count the birds" README.md
+            git push
+          fi
