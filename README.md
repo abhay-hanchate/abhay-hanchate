@@ -2,6 +2,6 @@
 
 I'm Abhay. I build things for the web, from Mumbai.
 
-<!--birds-->Those are **1,334 birds**, one for every contribution I made in the past year.<!--/birds--> They are counted again every day.
+<!--birds-->Those are **1,335 birds**, one for every contribution I made in the past year.<!--/birds--> They are counted again every day.
 
 <a href="https://abhayhanchate.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-night.svg"><img src="assets/portfolio-day.svg" width="33.33%" alt="Portfolio"></picture></a><a href="https://linkedin.com/in/abhay-hanchate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-night.svg"><img src="assets/linkedin-day.svg" width="33.33%" alt="LinkedIn"></picture></a><a href="mailto:abhayhanchate.work@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-night.svg"><img src="assets/email-day.svg" width="33.33%" alt="Email"></picture></a>
