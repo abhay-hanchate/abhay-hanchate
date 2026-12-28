@@ -14,6 +14,6 @@ I've also worked on:
 
 I'm a web developer too, at Vision Systems and Solutions. I built their website, and then they hired me.
 
-Those are <!--birds-->**birds**, one for every contribution I made in the past year.<!--/birds--> They are counted again every day.
+Those are <!--birds-->**1,342 birds**, one for every contribution I made in the past year.<!--/birds--> They are counted again every day.
 
 <a href="https://abhayhanchate.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-night.svg"><img src="assets/portfolio-day.svg" width="33.33%" alt="Portfolio"></picture></a><a href="https://linkedin.com/in/abhay-hanchate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-night.svg"><img src="assets/linkedin-day.svg" width="33.33%" alt="LinkedIn"></picture></a><a href="mailto:abhayhanchate.work@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-night.svg"><img src="assets/email-day.svg" width="33.33%" alt="Email"></picture></a>
