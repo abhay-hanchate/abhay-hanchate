@@ -2,7 +2,7 @@
 
 I'm Abhay, from Mumbai. I'm doing a B.Tech in AI and Data Science at SIES GST, and I like building AI for things you can check against the real world.
 
-Currently working on **deep learning for aviation safety**, **computer vision**, **large language models** and **quantum physics**.
+
 
 I've also worked on:
 
